@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo.svg" alt="AgentNexus Logo" width="150" height="150">
+  <img src="assets/logo.png" alt="AgentNexus Logo" width="150" height="150">
 
   # AgentNexus
 
