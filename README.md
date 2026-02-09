@@ -1,6 +1,16 @@
-# AgentNexus
+<div align="center">
+  <img src="assets/logo.svg" alt="AgentNexus Logo" width="150" height="150">
 
-> **The Central Hub for Multi-Agent Coordination**
+  # AgentNexus
+
+  **The Central Hub for Multi-Agent Coordination**
+
+  [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+  [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue.svg)](https://www.typescriptlang.org/)
+  [![Node](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen.svg)](https://nodejs.org/)
+</div>
+
+---
 
 AgentNexus is a powerful multi-agent orchestration system that assembles virtual teams to tackle complex tasks. Each team consists of **3 specialized executor agents + 1 independent QA agent**, coordinated by a **Leadership Council** using separation-of-powers governance (三权分立).
 
